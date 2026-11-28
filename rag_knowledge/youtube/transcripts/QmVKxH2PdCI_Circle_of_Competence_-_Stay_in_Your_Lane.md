@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=QmVKxH2PdCI
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-11-22T20:24:34.678849
+**Ingested**: 2026-11-28T20:59:24.080976
 
 ## Key Concepts
 Value Investing
