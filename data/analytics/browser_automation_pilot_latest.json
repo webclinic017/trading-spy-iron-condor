@@ -1,6 +1,6 @@
 {
-  "run_id": "pilot-20261129T104006Z",
-  "generated_at_utc": "2026-11-29T10:40:06.854882Z",
+  "run_id": "pilot-20261130T115354Z",
+  "generated_at_utc": "2026-11-30T11:53:55.023384Z",
   "tasks": [
     {
       "task_id": "gh_pages_home",
@@ -64,8 +64,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2026-11-29T10:40:06.432795Z",
-      "latency_ms": 86.392,
+      "started_at_utc": "2026-11-30T11:53:54.333758Z",
+      "latency_ms": 265.048,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -76,8 +76,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2026-11-29T10:40:06.519901Z",
-      "latency_ms": 83.044,
+      "started_at_utc": "2026-11-30T11:53:54.599533Z",
+      "latency_ms": 124.958,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -88,8 +88,8 @@
       "run_index": 1,
       "status": "success",
       "detail": "HTTP fetch check passed.",
-      "started_at_utc": "2026-11-29T10:40:06.603756Z",
-      "latency_ms": 84.885,
+      "started_at_utc": "2026-11-30T11:53:54.725220Z",
+      "latency_ms": 93.683,
       "retries": 0,
       "http_status": 200,
       "cost_usd": 0.0
@@ -100,8 +100,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 403",
-      "started_at_utc": "2026-11-29T10:40:06.689419Z",
-      "latency_ms": 27.948,
+      "started_at_utc": "2026-11-30T11:53:54.819651Z",
+      "latency_ms": 106.115,
       "retries": 0,
       "http_status": 403,
       "cost_usd": 0.0
@@ -111,11 +111,11 @@
       "task_id": "linkedin_profile",
       "run_index": 1,
       "status": "failed",
-      "detail": "HTTP 999",
-      "started_at_utc": "2026-11-29T10:40:06.717837Z",
-      "latency_ms": 136.219,
+      "detail": "HTTP 429",
+      "started_at_utc": "2026-11-30T11:53:54.926159Z",
+      "latency_ms": 96.633,
       "retries": 0,
-      "http_status": 999,
+      "http_status": 429,
       "cost_usd": 0.0
     }
   ],
@@ -127,7 +127,7 @@
       "failed": 4,
       "skipped": 0,
       "success_rate": 0.2,
-      "avg_latency_ms": 83.6976,
+      "avg_latency_ms": 137.2874,
       "avg_retries": 0.0,
       "cost_usd_total": 0.0,
       "cost_per_success_usd": 0.0
