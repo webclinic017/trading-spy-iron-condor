@@ -3,12 +3,12 @@
     "name": "Kimi K2",
     "input_cost_per_1m": 0.6,
     "output_cost_per_1m": 2.5,
-    "fetched_at": "2026-11-30T23:50:24.873318"
+    "fetched_at": "2026-12-02T08:22:29.055706"
   },
   "deepseek/deepseek-chat": {
     "name": "DeepSeek V3 (chat)",
     "input_cost_per_1m": 0.2574,
     "output_cost_per_1m": 1.0287,
-    "fetched_at": "2026-11-30T23:50:24.873405"
+    "fetched_at": "2026-12-02T08:22:29.055790"
   }
 }
