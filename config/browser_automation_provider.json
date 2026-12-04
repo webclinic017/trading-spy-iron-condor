@@ -1,5 +1,5 @@
 {
-  "confidence": 0.2,
+  "confidence": 0.1,
   "policy": {
     "cost_weight": 2.0,
     "default_provider": "local",
@@ -11,6 +11,6 @@
   },
   "preferred_provider": "local",
   "reason": "no eligible provider; fallback to default",
-  "selected_at_utc": "2026-12-02T17:36:47.072033Z",
-  "source_run_id": "pilot-20261202T173646Z"
+  "selected_at_utc": "2026-12-04T10:20:51.050575Z",
+  "source_run_id": "pilot-20261204T102050Z"
 }
