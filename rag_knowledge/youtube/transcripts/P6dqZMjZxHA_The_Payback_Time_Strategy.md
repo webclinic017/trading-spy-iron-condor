@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=P6dqZMjZxHA
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-12-05T21:24:02.588511
+**Ingested**: 2026-12-06T21:20:39.416554
 
 ## Key Concepts
 Rule #1, Options Strategy

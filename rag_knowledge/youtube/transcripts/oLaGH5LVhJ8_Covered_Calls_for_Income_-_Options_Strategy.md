@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=oLaGH5LVhJ8
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-12-05T21:24:10.891483
+**Ingested**: 2026-12-06T21:20:48.464593
 
 ## Key Concepts
 Margin of Safety, Options Strategy

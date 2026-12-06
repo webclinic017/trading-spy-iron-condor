@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=8pPnLzZmKKY
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-12-05T21:22:21.372575
+**Ingested**: 2026-12-06T21:18:46.902943
 
 ## Key Concepts
 4 Ms, Moat, Options Strategy, Value Investing
