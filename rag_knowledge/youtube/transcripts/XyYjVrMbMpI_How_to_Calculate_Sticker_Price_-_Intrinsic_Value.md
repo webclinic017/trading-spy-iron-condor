@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=XyYjVrMbMpI
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-12-06T21:19:52.843024
+**Ingested**: 2026-12-13T05:18:06.889114
 
 ## Key Concepts
 4 Ms, Margin of Safety, Intrinsic Value
