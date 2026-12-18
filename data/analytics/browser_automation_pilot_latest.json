@@ -1,6 +1,6 @@
 {
-  "run_id": "pilot-20261218T005123Z",
-  "generated_at_utc": "2026-12-18T00:51:23.905874Z",
+  "run_id": "pilot-20261218T190247Z",
+  "generated_at_utc": "2026-12-18T19:02:50.506405Z",
   "tasks": [
     {
       "task_id": "gh_pages_home",
@@ -64,8 +64,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2026-12-18T00:51:23.486485Z",
-      "latency_ms": 125.428,
+      "started_at_utc": "2026-12-18T19:02:47.943078Z",
+      "latency_ms": 139.913,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -76,8 +76,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2026-12-18T00:51:23.612541Z",
-      "latency_ms": 111.924,
+      "started_at_utc": "2026-12-18T19:02:48.083942Z",
+      "latency_ms": 156.72,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -88,8 +88,8 @@
       "run_index": 1,
       "status": "success",
       "detail": "HTTP fetch check passed.",
-      "started_at_utc": "2026-12-18T00:51:23.725004Z",
-      "latency_ms": 31.899,
+      "started_at_utc": "2026-12-18T19:02:48.242095Z",
+      "latency_ms": 103.072,
       "retries": 0,
       "http_status": 200,
       "cost_usd": 0.0
@@ -98,24 +98,24 @@
       "provider": "local",
       "task_id": "x_profile",
       "run_index": 1,
-      "status": "failed",
-      "detail": "HTTP 403",
-      "started_at_utc": "2026-12-18T00:51:23.757540Z",
-      "latency_ms": 36.488,
+      "status": "success",
+      "detail": "HTTP fetch check passed.",
+      "started_at_utc": "2026-12-18T19:02:48.346146Z",
+      "latency_ms": 1158.982,
       "retries": 0,
-      "http_status": 403,
+      "http_status": 200,
       "cost_usd": 0.0
     },
     {
       "provider": "local",
       "task_id": "linkedin_profile",
       "run_index": 1,
-      "status": "failed",
-      "detail": "HTTP 999",
-      "started_at_utc": "2026-12-18T00:51:23.794499Z",
-      "latency_ms": 110.816,
+      "status": "success",
+      "detail": "HTTP fetch check passed.",
+      "started_at_utc": "2026-12-18T19:02:49.506114Z",
+      "latency_ms": 998.972,
       "retries": 0,
-      "http_status": 999,
+      "http_status": 200,
       "cost_usd": 0.0
     }
   ],
@@ -123,11 +123,11 @@
     "local": {
       "runs_total": 5,
       "attempted": 5,
-      "success": 1,
-      "failed": 4,
+      "success": 3,
+      "failed": 2,
       "skipped": 0,
-      "success_rate": 0.2,
-      "avg_latency_ms": 83.31099999999999,
+      "success_rate": 0.6,
+      "avg_latency_ms": 511.5317999999999,
       "avg_retries": 0.0,
       "cost_usd_total": 0.0,
       "cost_per_success_usd": 0.0
