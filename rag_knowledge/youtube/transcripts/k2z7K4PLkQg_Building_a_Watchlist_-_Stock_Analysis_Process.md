@@ -4,7 +4,7 @@
 **URL**: https://www.youtube.com/watch?v=k2z7K4PLkQg
 **Upload Date**: curated
 **Channel**: Phil Town - Rule #1 Investing
-**Ingested**: 2026-12-13T05:19:05.734671
+**Ingested**: 2026-12-19T17:40:53.520162
 
 ## Key Concepts
 4 Ms, Moat, Margin of Safety
