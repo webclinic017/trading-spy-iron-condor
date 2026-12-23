@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-22T09:11:38.077543Z",
+  "generated_at_utc": "2026-12-23T23:16:01.818515Z",
   "recommendation": {
     "candidates": {
       "local": {
         "attempted": 5,
-        "avg_latency_ms": 98.6434,
+        "avg_latency_ms": 154.7848,
         "cost_per_success_usd": 0.0,
         "eligible": false,
         "ineligible_reasons": [
           "success_rate<0.900"
         ],
         "success_rate": 0.2,
-        "utility": 0.199507
+        "utility": 0.199226
       }
     },
     "confidence": 0.1,
@@ -27,11 +27,11 @@
     "reason": "no eligible provider; fallback to default",
     "recommended_provider": "local"
   },
-  "run_id": "pilot-20261222T091137Z",
+  "run_id": "pilot-20261223T231601Z",
   "summary": {
     "local": {
       "attempted": 5,
-      "avg_latency_ms": 98.6434,
+      "avg_latency_ms": 154.7848,
       "avg_retries": 0.0,
       "cost_per_success_usd": 0.0,
       "cost_usd_total": 0.0,
