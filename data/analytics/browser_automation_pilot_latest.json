@@ -1,6 +1,6 @@
 {
-  "run_id": "pilot-20270101T200545Z",
-  "generated_at_utc": "2027-01-01T20:05:46.158491Z",
+  "run_id": "pilot-20270102T075315Z",
+  "generated_at_utc": "2027-01-02T07:53:15.854066Z",
   "tasks": [
     {
       "task_id": "gh_pages_home",
@@ -64,8 +64,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2027-01-01T20:05:45.429408Z",
-      "latency_ms": 191.556,
+      "started_at_utc": "2027-01-02T07:53:15.172954Z",
+      "latency_ms": 165.968,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -76,8 +76,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 404",
-      "started_at_utc": "2027-01-01T20:05:45.621708Z",
-      "latency_ms": 145.897,
+      "started_at_utc": "2027-01-02T07:53:15.339598Z",
+      "latency_ms": 164.757,
       "retries": 0,
       "http_status": 404,
       "cost_usd": 0.0
@@ -88,8 +88,8 @@
       "run_index": 1,
       "status": "success",
       "detail": "HTTP fetch check passed.",
-      "started_at_utc": "2027-01-01T20:05:45.768391Z",
-      "latency_ms": 139.06,
+      "started_at_utc": "2027-01-02T07:53:15.505121Z",
+      "latency_ms": 105.018,
       "retries": 0,
       "http_status": 200,
       "cost_usd": 0.0
@@ -99,11 +99,11 @@
       "task_id": "x_profile",
       "run_index": 1,
       "status": "failed",
-      "detail": "HTTP 403",
-      "started_at_utc": "2027-01-01T20:05:45.908312Z",
-      "latency_ms": 61.16,
+      "detail": "Expected text not found.",
+      "started_at_utc": "2027-01-02T07:53:15.610991Z",
+      "latency_ms": 61.626,
       "retries": 0,
-      "http_status": 403,
+      "http_status": 200,
       "cost_usd": 0.0
     },
     {
@@ -112,8 +112,8 @@
       "run_index": 1,
       "status": "failed",
       "detail": "HTTP 999",
-      "started_at_utc": "2027-01-01T20:05:45.969908Z",
-      "latency_ms": 187.845,
+      "started_at_utc": "2027-01-02T07:53:15.673162Z",
+      "latency_ms": 180.122,
       "retries": 0,
       "http_status": 999,
       "cost_usd": 0.0
@@ -127,7 +127,7 @@
       "failed": 4,
       "skipped": 0,
       "success_rate": 0.2,
-      "avg_latency_ms": 145.1036,
+      "avg_latency_ms": 135.4982,
       "avg_retries": 0.0,
       "cost_usd_total": 0.0,
       "cost_per_success_usd": 0.0
