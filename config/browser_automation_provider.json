@@ -11,6 +11,6 @@
   },
   "preferred_provider": "local",
   "reason": "no eligible provider; fallback to default",
-  "selected_at_utc": "2027-01-01T20:05:46.158491Z",
-  "source_run_id": "pilot-20270101T200545Z"
+  "selected_at_utc": "2027-01-02T01:19:41.770953Z",
+  "source_run_id": "pilot-20270102T011941Z"
 }
